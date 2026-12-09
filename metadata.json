@@ -1,0 +1,6 @@
+{
+  "name": "MeeTube",
+  "description": "Lightweight YouTube-inspired video and music player with Shorts & Focus streaming, background audio, and offline video downloader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
